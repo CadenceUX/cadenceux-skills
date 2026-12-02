@@ -12,6 +12,8 @@ work without ADK too.
 
 Built and maintained by [Darrin Southern](https://www.linkedin.com/in/darrin-southern/).
 
+**Learn more:** [Lesson 04: Install FileMaker Skills](https://www.cadenceux.com.au/academy/install-filemaker-skills-marketplace), in the free [Train Your FileMaker AI Agent](https://www.cadenceux.com.au/academy/train-your-filemaker-ai-agent) class.
+
 ## Install
 
 **Claude Code** (terminal, desktop app Code tab, VS Code):
