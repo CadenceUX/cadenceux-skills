@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "about": "Latest release of each CadenceUX FileMaker skill, and the toolchain the set was last tested with. Read by fmp-dev-orchestrator's stack check. Update on every skill release (cadenceux-skill-creator release checklist).",
   "skills": {
     "fmp-dev-orchestrator": {
-      "version": "4.0.0",
+      "version": "4.1.0",
       "repo": "https://github.com/CadenceUX/fmp-dev-orchestrator-skill"
     },
     "cadenceux-developer-experience": {
-      "version": "3.0.0",
+      "version": "3.1.0",
       "repo": "https://github.com/CadenceUX/cadenceux-developer-experience-skill"
     },
     "claris-filemaker-pro": {
-      "version": "3.0.3",
+      "version": "3.1.0",
       "repo": "https://github.com/CadenceUX/claris-filemaker-pro-skill"
     },
     "fmp-dev-design-patterns": {
-      "version": "3.0.2",
+      "version": "3.0.3",
       "repo": "https://github.com/CadenceUX/fmp-dev-design-patterns"
     },
     "cadenceux-filemaker-standards": {
@@ -25,27 +25,27 @@
       "kind": "ADK standards pack (pack name: cadenceux)"
     },
     "cadenceux-fms-docker-setup": {
-      "version": "1.6.3",
+      "version": "1.6.4",
       "repo": "https://github.com/CadenceUX/cadenceux-fms-docker-setup-skill"
     },
     "cadenceux-ottofms-docker-setup": {
-      "version": "1.1.3",
+      "version": "1.1.4",
       "repo": "https://github.com/CadenceUX/cadenceux-ottofms-docker-setup-skill"
     },
     "cadenceux-fms-security": {
-      "version": "1.5.0",
+      "version": "1.7.0",
       "repo": "https://github.com/CadenceUX/cadenceux-fms-security-skill"
     },
     "monkeybread-mbs-plugin": {
-      "version": "2.1.1",
+      "version": "2.1.2",
       "repo": "https://github.com/CadenceUX/monkeybread-mbs-plugin-skill"
     },
     "goya-be-plugin": {
-      "version": "1.4.2",
+      "version": "1.4.3",
       "repo": "https://github.com/CadenceUX/goya-be-plugin-skill"
     },
     "beezwax-bbox-plugin": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "repo": "https://github.com/CadenceUX/beezwax-bbox-plugin-skill"
     },
     "cadenceux-skill-creator": {
@@ -66,13 +66,14 @@
     "cadenceux-dx": "Renamed 2026-11-27: replaced by cadenceux-developer-experience (same repo, new name). Install that, with fmp-dev-orchestrator, and remove this one."
   },
   "tested_with": {
-    "date": "2026-11-24",
+    "date": "2026-12-04",
     "adt": {
       "channel": "preview",
       "note": "Superseded by tested_with.adk: the ADT preview became Claris's public ADK. Kept for fmp-dev-orchestrator 2.1.3 installs."
     },
     "filemaker_server": {
-      "version": "26.0.3"
+      "version": "26.1.1",
+      "note": "Release notes and advisories checked; the Docker runbook hasn't been run on 26.1.1 yet."
     },
     "mbs_plugin": {
       "version": "16.5"
@@ -84,19 +85,30 @@
       "version": "1.06"
     },
     "adk": {
-      "version": "0.17.0",
+      "version": "0.18.0",
       "engine": "26.1.1",
-      "filemaker_pro": "26.1.1"
+      "filemaker_pro": "26.1.2"
+    }
+  },
+  "developer_preview": {
+    "filemaker_pro": {
+      "version": "26.1.2",
+      "expires": "2027-02",
+      "name": "Developer Preview of FileMaker Pro with the Agentic Development Kit",
+      "note": "Public, standalone build shipped with ADK, not in the Claris updates feed. Fine for agentic development; users get the public release."
     }
   },
   "sources": {
     "claris_updates_feed": "https://www.claris.com/cms/resources/downloads/updaters/product-updaters.txt",
     "adt_updates_feed": null,
-    "adt_updates_note": "No public ADT update feed yet. The stack check also looks for an ADT entry in the Claris updates feed, so once Claris publishes ADT there (as it does for FileMaker Pro and Server) the check reports the latest ADT with no skill change. If Claris publishes a separate feed, set adt_updates_feed here.",
+    "adt_updates_note": "Retired: ADT became Claris's public ADK. The stack check reads the latest ADK from adk_manifest. Kept for fmp-dev-orchestrator 2.1.x installs.",
     "adt_preview_hub": "https://community.claris.com/en/s/developer-preview-hub",
     "mbs_release_notes": "https://www.monkeybreadsoftware.com/filemaker/releasenotes.shtml",
     "baseelements_releases": "https://github.com/GoyaPtyLtd/BaseElements-Plugin/releases",
-    "bbox_wiki": "https://github.com/beezwax/bbox-documentation/wiki"
+    "bbox_wiki": "https://github.com/beezwax/bbox-documentation/wiki",
+    "adk_manifest": "https://downloads.claris.com/adk/manifest.json",
+    "adk_release_notes": "https://help.claris.com/en/agentic-development-kit-release-notes/content/index.html",
+    "fms_release_notes": "https://help.claris.com/en/server-release-notes/content/"
   },
   "outside_set": {
     "clockwork-inspector": "Not part of the CadenceUX FileMaker set. Not superseded by ADK: keep it if you use it."
